@@ -1,0 +1,9 @@
+# Ignore Excel & CSV files (your data)
+*.xlsx
+*.xls
+*.csv
+
+
+
+# Ignore virtual environment
+venv/
